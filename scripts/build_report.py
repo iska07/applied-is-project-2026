@@ -25,7 +25,8 @@ for source in [ROOT / 'artifacts/load/results.json', ROOT / 'artifacts/pytest.xm
     if source.exists():
         shutil.copy2(source, EVIDENCE / source.name)
 for source in (ROOT / 'artifacts/load').glob('*_stats.csv'):
-    shutil.copy2(source, EVIDENCE / source.name)
+    lines = [line for line in source.read_text(encoding='utf-8-sig').splitlines() if line]
+    (EVIDENCE / source.name).write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
 
 font_dir = Path(os.environ.get('FORMA_FONT_DIR', 'C:/Windows/Fonts'))
 pdfmetrics.registerFont(TTFont('Arial', str(font_dir / 'arial.ttf')))
