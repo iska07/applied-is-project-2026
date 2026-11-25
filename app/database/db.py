@@ -10,7 +10,7 @@ load_dotenv()
 
 def make_engine(url: str):
     if not url.startswith("sqlite:"):
-        raise ValueError("This teaching project supports SQLite; see docs/architecture.md.")
+        raise ValueError("This teaching project supports SQLite; see docs/labs.md.")
     engine = create_engine(url, connect_args={"check_same_thread": False, "timeout": 30})
 
     @event.listens_for(engine, "connect")

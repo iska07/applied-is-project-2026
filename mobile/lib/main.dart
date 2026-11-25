@@ -367,12 +367,14 @@ class _ClubShellState extends State<ClubShell> {
         ),
       ),
       ResourceScreen(
+        key: const ValueKey('clients'),
         api: widget.api,
         resource: 'clients',
         onExpired: widget.onExit,
         embedded: true,
       ),
       ResourceScreen(
+        key: const ValueKey('sessions'),
         api: widget.api,
         resource: 'sessions',
         onExpired: widget.onExit,

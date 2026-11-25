@@ -74,6 +74,13 @@ void main() {
     await tester.tap(find.byIcon(Icons.people_outline));
     await tester.pumpAndSettle();
     expect(find.text('Алия Тест'), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.calendar_month_outlined));
+    await tester.pumpAndSettle();
+    expect(find.text('Здесь пока пусто'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.byIcon(Icons.people_outline));
+    await tester.pumpAndSettle();
+    expect(find.text('Алия Тест'), findsOneWidget);
     await tester.enterText(find.byType(TextField).first, 'absent');
     await tester.pumpAndSettle();
     expect(find.text('Здесь пока пусто'), findsOneWidget);

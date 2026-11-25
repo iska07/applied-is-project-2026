@@ -2,16 +2,6 @@
 
 Мобильный клиент ИС фитнес-центра. Жалгасов Искандер, Ис24А1. Запуск, тесты и сборка APK описаны в [основном README](../README.md).
 
-## Getting Started
+Flutter 3.50.1 / Dart 3.14. Семь Unit и два Widget tests прошли; браузерная сборка проверена. Android APK пока не собран: требуется установить NDK 28.2.13676358.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+`lib/api.dart` — HTTP-клиент, авторизация и валидаторы; `lib/main.dart` — приложение, вход и навигация; `lib/screens.dart` — обзор и списки; `lib/editor.dart` — формы CRUD. Токен хранится только в памяти, URL сервера — в SharedPreferences. Данные сохраняются в общей серверной SQLite.
