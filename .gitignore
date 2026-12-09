@@ -231,3 +231,6 @@ mobile/.dart_tool/
 mobile/android/local.properties
 !mobile/lib/
 !mobile/lib/**
+mobile/android/.kotlin/
+output/android/
+!docs/evidence/coverage.xml

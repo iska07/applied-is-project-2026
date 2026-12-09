@@ -1,0 +1,5 @@
+2026-12-09T06:17:59.6701790Z No issues found! (ran in 7.4s)
+2026-12-09T06:18:12.9691052Z 🎉 9 tests passed.
+2026-12-09T06:21:15.7813413Z ✓ Built build/app/outputs/flutter-apk/app-debug.apk
+2026-12-09T06:21:15.9663078Z   if-no-files-found: warn
+2026-12-09T06:21:20.5726040Z Artifact download URL: https://github.com/iska07/applied-is-project-2026/actions/runs/48242526617/artifacts/16255332282

@@ -1,0 +1,37 @@
+{
+  "date": "09.12.2026",
+  "backend_tests": 36,
+  "flutter_unit_tests": 7,
+  "flutter_widget_tests": 2,
+  "flutter_analyze": "passed",
+  "bandit_findings": 0,
+  "load_test_date": "25.11.2026",
+  "figma_screens": 6,
+  "figma_transitions": 17,
+  "figma_status": "Созданы шесть редактируемых экранов, 17 переходов ON_CLICK и стартовый экран входа. Проверены структура переходов и экспорты входа, редактора и профиля.",
+  "android_built": true,
+  "android_tested": true,
+  "android_status": "09.12.2026 APK собран локально и в GitHub Actions, установлен на эмулятор Pixel 8 (API 37). Проверены вход, пустые формы, создание/чтение/изменение/удаление клиента, поиск, переход в расписание и профиль, выход. Временная запись удалена.",
+  "docker_passed": true,
+  "docker_status": "09.12.2026 в GitHub Actions (Ubuntu) успешно собраны и запущены оба контейнера. Проверены API, Streamlit и сохранение записи после docker compose down/up. Локально Docker Engine не установлен.",
+  "ci_passed": true,
+  "ci_status": "09.12.2026 основной workflow завершился успешно: 36 pytest, Bandit, Docker smoke/persistence, flutter analyze, 9 Flutter tests и сборка APK. Отдельно выполнена демонстрация red → green с намеренным нарушением и восстановлением контракта /health.",
+  "ci_runs": [
+    {
+      "label": "Основной CI: все задания прошли",
+      "url": "https://github.com/iska07/applied-is-project-2026/actions/runs/48242526617"
+    },
+    {
+      "label": "Red: 1 failed, 35 passed",
+      "url": "https://github.com/iska07/applied-is-project-2026/actions/runs/48242759577"
+    },
+    {
+      "label": "Green: 36 passed",
+      "url": "https://github.com/iska07/applied-is-project-2026/actions/runs/48242908167"
+    }
+  ],
+  "ci_commit": "ae35c57cf9170629f79fd1a1357ff0069ee45d6d",
+  "ci_red_commit": "54450deb410ba87e0e931f78192f30a1d17a3d60",
+  "ci_green_commit": "eb3d9836e71d32a1e75e59cbe6f41fe5be17617c",
+  "apk_artifact_url": "https://github.com/iska07/applied-is-project-2026/actions/runs/48242526617/artifacts/16255332282"
+}

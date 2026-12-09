@@ -10,7 +10,9 @@
 
 ## Быстрый запуск
 
-Требуется Python 3.13. Из корня репозитория:
+Требуется Python 3.13. В Windows дважды нажмите **START_FORMA.cmd**: серверы запустятся, приложение откроется в обычном браузере. Повторный запуск использует уже работающие процессы проекта.
+
+Ручной запуск из корня репозитория:
 
 ```powershell
 python -m venv .venv
@@ -78,14 +80,16 @@ New-Item -ItemType Directory -Force artifacts
 
 Нагрузка: 5 пользователей × 60 с, 20 × 120 с, 50 × 180 с и 100 × 180 с. Отдельная тестовая БД и порт 8001; результаты в `artifacts/load/`. Порт 8001 должен быть свободен.
 
-Workflow GitHub Actions настроен на проверку Python, безопасности, сборки контейнеров, API/UI и сохранения данных после перезапуска Compose; отдельное задание предназначено для проверки Flutter и публикации APK. Удалённый запуск пока не выполнен: нет доступа на запись в репозиторий.
+**GitHub Actions успешно выполнен 09.12.2026:** [сервер, Docker и Android](https://github.com/iska07/applied-is-project-2026/actions/runs/48242526617). Контейнеры проверены на Ubuntu, включая сохранение данных после перезапуска. [Скачать APK из артефакта](https://github.com/iska07/applied-is-project-2026/actions/runs/48242526617/artifacts/16255332282) (требуется вход в GitHub). Для лабораторной 8 сохранены [красный запуск](https://github.com/iska07/applied-is-project-2026/actions/runs/48242759577) и [зелёный запуск после исправления](https://github.com/iska07/applied-is-project-2026/actions/runs/48242908167) в отдельной ветке `lab8/ci-red-green`.
 
-Фактически выполнены: 36 pytest cases, 7 Unit + 2 Widget tests Flutter, `flutter analyze`, Bandit и четыре этапа Locust. Во всех этапах нагрузки — 0 ошибок. Flutter Web собран и проверен в браузере. Android APK не создан из-за неполной установки NDK; Docker локально не запускался. Подробности и ограничения перечислены в отчёте.
+Фактически выполнены: 36 pytest cases, 7 Unit + 2 Widget tests Flutter, `flutter analyze`, Bandit и четыре этапа Locust (25.11.2026, 0 ошибок). Flutter Web проверен в браузере. Android APK собран локально и в CI, установлен на эмулятор Pixel 8. Проверки Android и исходные результаты сохранены в `docs/evidence/`. В Figma готовы шесть экранов и 17 переходов.
 
 - [Лабораторные 1–11 и архитектура](docs/labs.md)
 - [Тестовые сценарии, результаты и дефекты](docs/testing.md)
 - [Сценарий защиты на 5–7 минут](docs/defense.md)
 - [PDF-отчёт с титульным листом и скриншотами](output/pdf/FORMA_report_Zhalgasov_IS24A1.pdf)
+- [Редактируемый отчёт Word](output/docx/FORMA_report_Zhalgasov_IS24A1.docx)
+- [Интерактивный прототип Figma](https://www.figma.com/proto/59mER2P5pfqkTTZyqqp8Lb?node-id=5-2631&starting-point-node-id=5%3A2631)
 - [Исходные результаты проверок](docs/evidence/)
 
 ## API и ограничения
@@ -140,3 +144,7 @@ SQLite включает внешние ключи и WAL; операции за�
 - requirements.txt — зависимости Python.
 
 Точные версии Python-зависимостей: `requirements-lock.txt`. Мобильный код: `mobile/lib`, Unit/Widget tests: `mobile/test`. Серверные тесты: `tests`.
+
+## Пересборка отчёта
+
+Установите `python-docx`, затем выполните `python scripts/build_report.py`. Скрипт формирует Word из `docs/evidence/completion.json`, JUnit XML и сохранённых снимков. Если LibreOffice доступен в PATH, он экспортирует тот же документ в PDF; иначе укажите `--libreoffice "путь/к/soffice.exe"`. Перед сдачей проверьте страницы экспортированного PDF. Проверки проекта запускаются отдельно: генератор отчёта сам их не выполняет.
