@@ -52,7 +52,7 @@ def home():
 @app.get("/health", tags=["Система"])
 def health(session: Session = Depends(db.get_session)):
     session.exec(text("SELECT 1"))
-    return {"status": "ok"}
+    return {"status": "broken-for-lab8-demo"}
 
 
 @app.get("/stats", tags=["Система"])
