@@ -218,3 +218,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Application state and generated verification artifacts
+data/
+*.db
+*.db-shm
+*.db-wal
+artifacts/
+.env
+mobile/build/
+mobile/.dart_tool/
+mobile/android/local.properties
+!mobile/lib/
+!mobile/lib/**
+mobile/android/.kotlin/
+output/android/
+!docs/evidence/coverage.xml

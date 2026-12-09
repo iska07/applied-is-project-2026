@@ -1,0 +1,10 @@
+2026-12-09T06:19:32.6428040Z E       AssertionError: assert {'status': 'b...or-lab8-demo'} == {'status': 'ok'}
+2026-12-09T06:19:32.6429072Z E         {'status': 'broken-for-lab8-demo'} != {'status': 'ok'}
+2026-12-09T06:19:32.6430724Z E         +     'status': 'broken-for-lab8-demo',
+2026-12-09T06:19:32.6431322Z tests/test_api.py:13: AssertionError
+2026-12-09T06:19:32.6435032Z FAILED tests/test_api.py::test_health_and_openapi - AssertionError: assert {'status': 'b...or-lab8-demo'} == {'status': 'ok'}
+2026-12-09T06:19:32.6436000Z   {'status': 'broken-for-lab8-demo'} != {'status': 'ok'}
+2026-12-09T06:19:32.6437040Z   +     'status': 'broken-for-lab8-demo',
+2026-12-09T06:19:32.6437413Z 1 failed, 35 passed, 1 warning in 3.60s
+2026-12-09T06:19:32.8680147Z   if-no-files-found: warn
+2026-12-09T06:19:34.1488648Z Artifact download URL: https://github.com/iska07/applied-is-project-2026/actions/runs/48242759577/artifacts/16255242034

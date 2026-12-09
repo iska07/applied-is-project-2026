@@ -1,0 +1,3 @@
+2026-12-09T06:20:32.6638097Z 36 passed, 1 warning in 3.35s
+2026-12-09T06:20:32.7987853Z   if-no-files-found: warn
+2026-12-09T06:20:33.7586400Z Artifact download URL: https://github.com/iska07/applied-is-project-2026/actions/runs/48242908167/artifacts/16255071486

@@ -1,0 +1,5 @@
+2026-12-09T06:17:50.8440252Z 36 passed, 1 warning in 4.36s
+2026-12-09T06:18:57.8129328Z Container smoke check passed: create
+2026-12-09T06:19:15.5500439Z Container smoke check passed: verify
+2026-12-09T06:19:16.7595983Z   if-no-files-found: warn
+2026-12-09T06:19:17.9052008Z Artifact download URL: https://github.com/iska07/applied-is-project-2026/actions/runs/48242526617/artifacts/16255450540

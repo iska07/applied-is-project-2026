@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "device": "Pixel_8 / sdk_gphone16k_x86_64",
+  "android_api": 37,
+  "apk_sha256": "9b73da8624dac547f6176e4fcfc9c8f50473fc304895cb8e5b433c0ffdd4c529",
+  "checks": [
+    {
+      "scenario": "Вход admin",
+      "result": "passed"
+    },
+    {
+      "scenario": "Валидация пустого входа",
+      "result": "passed"
+    },
+    {
+      "scenario": "Список клиентов",
+      "result": "passed"
+    },
+    {
+      "scenario": "Валидация пустой формы клиента",
+      "result": "passed"
+    },
+    {
+      "scenario": "Создание Android QA",
+      "result": "passed"
+    },
+    {
+      "scenario": "Поиск по email",
+      "result": "passed"
+    },
+    {
+      "scenario": "Изменение имени на Android QA Updated",
+      "result": "passed"
+    },
+    {
+      "scenario": "Подтверждаемое удаление временного клиента",
+      "result": "passed"
+    },
+    {
+      "scenario": "Расписание показывает занятия",
+      "result": "passed"
+    },
+    {
+      "scenario": "Профиль и выход",
+      "result": "passed"
+    }
+  ],
+  "crash_log_matches": [],
+  "test_record_deleted": true,
+  "method": "Installed debug APK; adb input and UI Automator hierarchy; real local FastAPI, no mock"
+}

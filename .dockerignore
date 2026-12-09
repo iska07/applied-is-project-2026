@@ -1,0 +1,17 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.coverage
+.env
+.env.*
+data
+*.db*
+artifacts
+mobile
+docs
+tests
+.github
+*.log
